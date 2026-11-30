@@ -19,7 +19,7 @@
    "lastFailureKind": null
   },
   "saleconsole.platinumlist.net": {
-   "fails": 378,
+   "fails": 379,
    "down": true,
    "downSince": "2026-09-14T13:06:29.326Z",
    "lastAlertAt": "2026-09-14T13:06:29.326Z",
@@ -91,10 +91,10 @@
    "lastFailureKind": null
   }
  },
- "updatedAt": "2026-11-29T21:30:29.174Z",
+ "updatedAt": "2026-11-30T02:52:27.010Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-11-29T21:30:29.174Z",
+  "lastRunAt": "2026-11-30T02:52:27.010Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
