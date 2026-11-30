@@ -21,13 +21,19 @@
    "traffic": "high"
   },
   {
-   "host": "bred.platinumlist.net",
+   "host": "platinumlist.londontheatredirect.com",
+   "type": "whitelabel",
+   "probe": "/",
+   "traffic": "high"
+  },
+  {
+   "host": "arabian-days.platinumlist.net",
    "type": "satellite",
    "probe": "/wp-json/",
    "traffic": "high"
   },
   {
-   "host": "platinumlast.com",
+   "host": "pltinuumlist-jo.com",
    "type": "whitelabel",
    "probe": "/",
    "probe_unverified": true,
@@ -40,19 +46,7 @@
    "traffic": "high"
   },
   {
-   "host": "pltinuumlist-jo.com",
-   "type": "whitelabel",
-   "probe": "/",
-   "traffic": "high"
-  },
-  {
-   "host": "platinumlist.londontheatredirect.com",
-   "type": "whitelabel",
-   "probe": "/",
-   "traffic": "high"
-  },
-  {
-   "host": "pltinumlist-jo.com",
+   "host": "platinumlast.com",
    "type": "whitelabel",
    "probe": "/",
    "probe_unverified": true,
@@ -62,6 +56,13 @@
    "host": "london-musicals.uk",
    "type": "whitelabel",
    "probe": "/wp-json/",
+   "traffic": "high"
+  },
+  {
+   "host": "pltinuimlist.com",
+   "type": "whitelabel",
+   "probe": "/",
+   "probe_unverified": true,
    "traffic": "high"
   }
  ]
