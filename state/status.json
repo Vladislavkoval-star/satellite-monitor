@@ -28,18 +28,8 @@
    "lastFailureKind": null,
    "dedupedWithRender": true
   },
-  "pltinumlist-jo.com": {
-   "fails": 58,
-   "down": true,
-   "downSince": "2026-11-13T16:29:57.797Z",
-   "lastAlertAt": "2026-11-13T16:29:57.797Z",
-   "lastSslAlertAt": null,
-   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
-   "lastFailureKind": "dns",
-   "dedupedWithRender": true
-  },
   "platinumlast.com": {
-   "fails": 95,
+   "fails": 96,
    "down": true,
    "downSince": "2026-11-04T09:46:42.991Z",
    "lastAlertAt": "2026-11-04T09:46:42.991Z",
@@ -47,15 +37,6 @@
    "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
    "lastFailureKind": "dns",
    "dedupedWithRender": true
-  },
-  "bred.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
-   "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
   },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
@@ -76,7 +57,7 @@
    "lastFailureKind": null
   },
   "pltinuumlist-jo.com": {
-   "fails": 14,
+   "fails": 15,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -93,9 +74,27 @@
    "lastSslAlertAt": null,
    "lastReason": null,
    "lastFailureKind": null
+  },
+  "arabian-days.platinumlist.net": {
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
+   "lastSslAlertAt": null,
+   "lastReason": null,
+   "lastFailureKind": null
+  },
+  "pltinuimlist.com": {
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-01T03:03:57.746Z",
+   "lastAlertAt": "2026-12-01T03:03:57.746Z",
+   "lastSslAlertAt": null,
+   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
+   "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-11-30T12:33:11.707Z",
+ "updatedAt": "2026-12-01T03:03:57.746Z",
  "connectivity": {
   "blind": false,
   "since": null,
@@ -103,7 +102,7 @@
   "samples": 2,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-11-30T12:33:11.706Z",
+  "lastRunAt": "2026-12-01T03:03:57.284Z",
   "lastAlertAt": null
  }
 }

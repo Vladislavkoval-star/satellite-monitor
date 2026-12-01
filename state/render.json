@@ -19,19 +19,10 @@
    "lastFailureKind": null
   },
   "saleconsole.platinumlist.net": {
-   "fails": 380,
+   "fails": 381,
    "down": true,
    "downSince": "2026-09-14T13:06:29.326Z",
    "lastAlertAt": "2026-09-14T13:06:29.326Z",
-   "lastSslAlertAt": null,
-   "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
-   "lastFailureKind": "content"
-  },
-  "pltinumlist-jo.com": {
-   "fails": 106,
-   "down": true,
-   "downSince": "2026-10-20T23:21:48.413Z",
-   "lastAlertAt": "2026-10-20T23:21:48.413Z",
    "lastSslAlertAt": null,
    "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
    "lastFailureKind": "content"
@@ -44,15 +35,6 @@
    "lastSslAlertAt": null,
    "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
    "lastFailureKind": "content"
-  },
-  "bred.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
-   "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
   },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
@@ -89,12 +71,21 @@
    "lastSslAlertAt": null,
    "lastReason": null,
    "lastFailureKind": null
+  },
+  "arabian-days.platinumlist.net": {
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
+   "lastSslAlertAt": null,
+   "lastReason": null,
+   "lastFailureKind": null
   }
  },
- "updatedAt": "2026-11-30T12:33:45.295Z",
+ "updatedAt": "2026-12-01T03:04:31.671Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-11-30T12:33:45.295Z",
+  "lastRunAt": "2026-12-01T03:04:31.670Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
