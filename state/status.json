@@ -29,7 +29,7 @@
    "dedupedWithRender": true
   },
   "platinumlast.com": {
-   "fails": 109,
+   "fails": 110,
    "down": true,
    "downSince": "2026-11-04T09:46:42.991Z",
    "lastAlertAt": "2026-11-04T09:46:42.991Z",
@@ -57,7 +57,7 @@
    "lastFailureKind": null
   },
   "pltinuumlist-jo.com": {
-   "fails": 28,
+   "fails": 29,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -85,7 +85,7 @@
    "lastFailureKind": null
   },
   "pltinuimlist.com": {
-   "fails": 14,
+   "fails": 15,
    "down": true,
    "downSince": "2026-12-01T03:03:57.746Z",
    "lastAlertAt": "2026-12-01T03:03:57.746Z",
@@ -94,15 +94,15 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-07T02:43:52.169Z",
+ "updatedAt": "2026-12-07T12:09:10.607Z",
  "connectivity": {
   "blind": false,
   "since": null,
   "consecutive": 0,
-  "samples": 9,
+  "samples": 2,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-07T02:43:52.167Z",
+  "lastRunAt": "2026-12-07T12:09:10.606Z",
   "lastAlertAt": null
  }
 }
