@@ -15,9 +15,9 @@
    "traffic": "high"
   },
   {
-   "host": "hafer.platinumlist.net",
+   "host": "arabian-days.platinumlist.net",
    "type": "satellite",
-   "probe": "/robots.txt",
+   "probe": "/wp-json/",
    "traffic": "high"
   },
   {
@@ -27,9 +27,15 @@
    "traffic": "high"
   },
   {
-   "host": "arabian-days.platinumlist.net",
+   "host": "hafer.platinumlist.net",
    "type": "satellite",
-   "probe": "/wp-json/",
+   "probe": "/robots.txt",
+   "traffic": "high"
+  },
+  {
+   "host": "uaeproleague.platinumlist.net",
+   "type": "satellite",
+   "probe": "/robots.txt",
    "traffic": "high"
   },
   {
@@ -40,16 +46,9 @@
    "traffic": "high"
   },
   {
-   "host": "saleconsole.platinumlist.net",
-   "type": "satellite",
-   "probe": "/",
-   "traffic": "high"
-  },
-  {
-   "host": "platinumlast.com",
+   "host": "paltenuamlaest.com",
    "type": "whitelabel",
    "probe": "/",
-   "probe_unverified": true,
    "traffic": "high"
   },
   {
@@ -59,7 +58,7 @@
    "traffic": "high"
   },
   {
-   "host": "pltinuimlist.com",
+   "host": "platienumlaiest.com",
    "type": "whitelabel",
    "probe": "/",
    "probe_unverified": true,
