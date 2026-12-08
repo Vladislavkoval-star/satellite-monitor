@@ -18,26 +18,6 @@
    "lastReason": null,
    "lastFailureKind": null
   },
-  "saleconsole.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
-   "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null,
-   "dedupedWithRender": true
-  },
-  "platinumlast.com": {
-   "fails": 110,
-   "down": true,
-   "downSince": "2026-11-04T09:46:42.991Z",
-   "lastAlertAt": "2026-11-04T09:46:42.991Z",
-   "lastSslAlertAt": null,
-   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
-   "lastFailureKind": "dns",
-   "dedupedWithRender": true
-  },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
    "down": false,
@@ -57,7 +37,7 @@
    "lastFailureKind": null
   },
   "pltinuumlist-jo.com": {
-   "fails": 29,
+   "fails": 30,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -84,17 +64,35 @@
    "lastReason": null,
    "lastFailureKind": null
   },
-  "pltinuimlist.com": {
-   "fails": 15,
+  "uaeproleague.platinumlist.net": {
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
+   "lastSslAlertAt": null,
+   "lastReason": null,
+   "lastFailureKind": null
+  },
+  "paltenuamlaest.com": {
+   "fails": 1,
    "down": true,
-   "downSince": "2026-12-01T03:03:57.746Z",
-   "lastAlertAt": "2026-12-01T03:03:57.746Z",
+   "downSince": "2026-12-08T01:52:42.024Z",
+   "lastAlertAt": "2026-12-08T01:52:42.024Z",
+   "lastSslAlertAt": null,
+   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
+   "lastFailureKind": "dns"
+  },
+  "platienumlaiest.com": {
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-08T01:52:42.024Z",
+   "lastAlertAt": "2026-12-08T01:52:42.024Z",
    "lastSslAlertAt": null,
    "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-07T12:09:10.607Z",
+ "updatedAt": "2026-12-08T01:52:42.024Z",
  "connectivity": {
   "blind": false,
   "since": null,
@@ -102,7 +100,7 @@
   "samples": 2,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-07T12:09:10.606Z",
+  "lastRunAt": "2026-12-08T01:52:41.633Z",
   "lastAlertAt": null
  }
 }

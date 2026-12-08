@@ -18,24 +18,6 @@
    "lastReason": null,
    "lastFailureKind": null
   },
-  "saleconsole.platinumlist.net": {
-   "fails": 395,
-   "down": true,
-   "downSince": "2026-09-14T13:06:29.326Z",
-   "lastAlertAt": "2026-09-14T13:06:29.326Z",
-   "lastSslAlertAt": null,
-   "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
-   "lastFailureKind": "content"
-  },
-  "platinumlast.com": {
-   "fails": 6,
-   "down": true,
-   "downSince": "2026-11-02T20:34:31.579Z",
-   "lastAlertAt": "2026-11-02T20:34:31.579Z",
-   "lastSslAlertAt": null,
-   "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
-   "lastFailureKind": "content"
-  },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
    "down": false,
@@ -80,12 +62,21 @@
    "lastSslAlertAt": null,
    "lastReason": null,
    "lastFailureKind": null
+  },
+  "uaeproleague.platinumlist.net": {
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
+   "lastSslAlertAt": null,
+   "lastReason": null,
+   "lastFailureKind": null
   }
  },
- "updatedAt": "2026-12-07T12:09:37.653Z",
+ "updatedAt": "2026-12-08T01:53:03.518Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-12-07T12:09:37.653Z",
+  "lastRunAt": "2026-12-08T01:53:03.517Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
