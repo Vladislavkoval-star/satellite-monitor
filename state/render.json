@@ -1,13 +1,13 @@
 {
  "hosts": {
   "laperle.platinumlist.net": {
-   "fails": 1,
-   "down": true,
-   "downSince": "2026-12-08T12:32:18.959Z",
-   "lastAlertAt": "2026-12-08T12:32:18.959Z",
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
    "lastSslAlertAt": null,
-   "lastReason": "почти пустая страница (151 символов текста) (2 попытки)",
-   "lastFailureKind": "content"
+   "lastReason": null,
+   "lastFailureKind": null
   },
   "london-musicals.uk": {
    "fails": 0,
@@ -73,10 +73,10 @@
    "lastFailureKind": null
   }
  },
- "updatedAt": "2026-12-08T12:32:18.959Z",
+ "updatedAt": "2026-12-08T23:45:12.022Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-12-08T12:32:18.334Z",
+  "lastRunAt": "2026-12-08T23:45:11.490Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
