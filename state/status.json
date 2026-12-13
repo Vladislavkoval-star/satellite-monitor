@@ -37,7 +37,7 @@
    "lastFailureKind": null
   },
   "pltinuumlist-jo.com": {
-   "fails": 38,
+   "fails": 39,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -74,7 +74,7 @@
    "lastFailureKind": null
   },
   "paltenuamlaest.com": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -83,7 +83,7 @@
    "lastFailureKind": "dns"
   },
   "platienumlaiest.com": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -92,15 +92,15 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-12T11:00:03.428Z",
+ "updatedAt": "2026-12-13T02:35:25.247Z",
  "connectivity": {
   "blind": false,
   "since": null,
   "consecutive": 0,
-  "samples": 3,
+  "samples": 2,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-12T11:00:03.427Z",
+  "lastRunAt": "2026-12-13T02:35:25.245Z",
   "lastAlertAt": null
  }
 }
