@@ -9,12 +9,6 @@
    "traffic": "high"
   },
   {
-   "host": "laperle.platinumlist.net",
-   "type": "satellite",
-   "probe": "/robots.txt",
-   "traffic": "high"
-  },
-  {
    "host": "arabian-days.platinumlist.net",
    "type": "satellite",
    "probe": "/wp-json/",
@@ -24,6 +18,12 @@
    "host": "platinumlist.londontheatredirect.com",
    "type": "whitelabel",
    "probe": "/",
+   "traffic": "high"
+  },
+  {
+   "host": "laperle.platinumlist.net",
+   "type": "satellite",
+   "probe": "/robots.txt",
    "traffic": "high"
   },
   {
@@ -39,6 +39,13 @@
    "traffic": "high"
   },
   {
+   "host": "plaeuinemt.com",
+   "type": "whitelabel",
+   "probe": "/",
+   "probe_unverified": true,
+   "traffic": "high"
+  },
+  {
    "host": "pltinuumlist-jo.com",
    "type": "whitelabel",
    "probe": "/",
@@ -49,16 +56,11 @@
    "host": "paltenuamlaest.com",
    "type": "whitelabel",
    "probe": "/",
+   "probe_unverified": true,
    "traffic": "high"
   },
   {
-   "host": "london-musicals.uk",
-   "type": "whitelabel",
-   "probe": "/wp-json/",
-   "traffic": "high"
-  },
-  {
-   "host": "platienumlaiest.com",
+   "host": "pletinemliest.com",
    "type": "whitelabel",
    "probe": "/",
    "probe_unverified": true,
