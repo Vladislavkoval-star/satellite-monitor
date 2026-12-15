@@ -9,15 +9,6 @@
    "lastReason": null,
    "lastFailureKind": null
   },
-  "london-musicals.uk": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
-   "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
-  },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
    "down": false,
@@ -73,10 +64,10 @@
    "lastFailureKind": null
   }
  },
- "updatedAt": "2026-12-14T06:42:59.840Z",
+ "updatedAt": "2026-12-15T02:48:21.684Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-12-14T06:42:59.840Z",
+  "lastRunAt": "2026-12-15T02:48:21.684Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
