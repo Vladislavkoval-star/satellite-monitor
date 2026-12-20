@@ -28,7 +28,7 @@
    "lastFailureKind": null
   },
   "pltinuumlist-jo.com": {
-   "fails": 64,
+   "fails": 65,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -65,7 +65,7 @@
    "lastFailureKind": null
   },
   "paltenuamlaest.com": {
-   "fails": 35,
+   "fails": 36,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -74,7 +74,7 @@
    "lastFailureKind": "dns"
   },
   "plaeuinemt.com": {
-   "fails": 23,
+   "fails": 24,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -83,7 +83,7 @@
    "lastFailureKind": "dns"
   },
   "pletinemliest.com": {
-   "fails": 23,
+   "fails": 24,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -92,7 +92,7 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-20T13:26:04.828Z",
+ "updatedAt": "2026-12-20T17:52:15.338Z",
  "connectivity": {
   "blind": false,
   "since": null,
@@ -100,7 +100,7 @@
   "samples": 2,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-20T13:26:04.827Z",
+  "lastRunAt": "2026-12-20T17:52:15.336Z",
   "lastAlertAt": null
  }
 }
