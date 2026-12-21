@@ -36,15 +36,6 @@
    "lastReason": "нечего купить: ни цены, ни CTA, ни кнопок, ни ссылок на билеты (2 попытки)",
    "lastFailureKind": "content"
   },
-  "hafer.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
-   "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
-  },
   "arabian-days.platinumlist.net": {
    "fails": 0,
    "down": false,
@@ -62,12 +53,21 @@
    "lastSslAlertAt": null,
    "lastReason": null,
    "lastFailureKind": null
+  },
+  "nye.platinumlist.net": {
+   "fails": 0,
+   "down": false,
+   "downSince": null,
+   "lastAlertAt": null,
+   "lastSslAlertAt": null,
+   "lastReason": null,
+   "lastFailureKind": null
   }
  },
- "updatedAt": "2026-12-21T04:22:57.125Z",
+ "updatedAt": "2026-12-21T12:07:04.113Z",
  "transportStorm": {
   "consecutive": 0,
-  "lastRunAt": "2026-12-21T04:22:57.125Z",
+  "lastRunAt": "2026-12-21T12:07:04.113Z",
   "hosts": [],
   "suppressed": false,
   "escalated": false
