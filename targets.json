@@ -27,7 +27,7 @@
    "traffic": "high"
   },
   {
-   "host": "hafer.platinumlist.net",
+   "host": "nye.platinumlist.net",
    "type": "satellite",
    "probe": "/robots.txt",
    "traffic": "high"
@@ -46,13 +46,6 @@
    "traffic": "high"
   },
   {
-   "host": "pltinuumlist-jo.com",
-   "type": "whitelabel",
-   "probe": "/",
-   "probe_unverified": true,
-   "traffic": "high"
-  },
-  {
    "host": "paltenuamlaest.com",
    "type": "whitelabel",
    "probe": "/",
@@ -60,7 +53,14 @@
    "traffic": "high"
   },
   {
-   "host": "pletinemliest.com",
+   "host": "plaemtenumlset.com",
+   "type": "whitelabel",
+   "probe": "/",
+   "probe_unverified": true,
+   "traffic": "high"
+  },
+  {
+   "host": "pltinuumlist-jo.com",
    "type": "whitelabel",
    "probe": "/",
    "probe_unverified": true,
