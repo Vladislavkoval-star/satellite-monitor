@@ -1,7 +1,7 @@
 {
  "hosts": {
   "laperle.platinumlist.net": {
-   "fails": 1,
+   "fails": 2,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -19,7 +19,7 @@
    "lastFailureKind": null
   },
   "ilt20.platinumlist.net": {
-   "fails": 1,
+   "fails": 2,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -28,7 +28,7 @@
    "lastFailureKind": "http"
   },
   "pltinuumlist-jo.com": {
-   "fails": 90,
+   "fails": 91,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -38,7 +38,7 @@
    "dedupedWithRender": true
   },
   "arabian-days.platinumlist.net": {
-   "fails": 1,
+   "fails": 2,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -47,7 +47,7 @@
    "lastFailureKind": "http"
   },
   "uaeproleague.platinumlist.net": {
-   "fails": 1,
+   "fails": 2,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -56,7 +56,7 @@
    "lastFailureKind": "http"
   },
   "paltenuamlaest.com": {
-   "fails": 61,
+   "fails": 62,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -65,7 +65,7 @@
    "lastFailureKind": "dns"
   },
   "plaeuinemt.com": {
-   "fails": 49,
+   "fails": 50,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -74,7 +74,7 @@
    "lastFailureKind": "dns"
   },
   "nye.platinumlist.net": {
-   "fails": 1,
+   "fails": 2,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -83,7 +83,7 @@
    "lastFailureKind": "http"
   },
   "plaemtenumlset.com": {
-   "fails": 22,
+   "fails": 23,
    "down": true,
    "downSince": "2026-12-21T12:06:14.284Z",
    "lastAlertAt": "2026-12-21T12:06:14.284Z",
@@ -92,7 +92,7 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-26T16:26:17.931Z",
+ "updatedAt": "2026-12-26T20:14:40.254Z",
  "connectivity": {
   "blind": false,
   "since": null,
@@ -100,7 +100,7 @@
   "samples": 3,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-26T16:26:17.566Z",
+  "lastRunAt": "2026-12-26T20:14:40.252Z",
   "lastAlertAt": null
  }
 }
