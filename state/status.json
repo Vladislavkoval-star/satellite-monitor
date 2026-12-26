@@ -1,13 +1,13 @@
 {
  "hosts": {
   "laperle.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-26T16:26:17.931Z",
+   "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
   },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
@@ -19,16 +19,16 @@
    "lastFailureKind": null
   },
   "ilt20.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-26T16:26:17.931Z",
+   "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
   },
   "pltinuumlist-jo.com": {
-   "fails": 89,
+   "fails": 90,
    "down": true,
    "downSince": "2026-11-26T10:55:43.937Z",
    "lastAlertAt": "2026-11-26T10:55:43.937Z",
@@ -38,25 +38,25 @@
    "dedupedWithRender": true
   },
   "arabian-days.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-26T16:26:17.931Z",
+   "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
   },
   "uaeproleague.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-26T16:26:17.931Z",
+   "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
   },
   "paltenuamlaest.com": {
-   "fails": 60,
+   "fails": 61,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -65,7 +65,7 @@
    "lastFailureKind": "dns"
   },
   "plaeuinemt.com": {
-   "fails": 48,
+   "fails": 49,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -74,16 +74,16 @@
    "lastFailureKind": "dns"
   },
   "nye.platinumlist.net": {
-   "fails": 0,
-   "down": false,
-   "downSince": null,
-   "lastAlertAt": null,
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-26T16:26:17.931Z",
+   "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": null,
-   "lastFailureKind": null
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
   },
   "plaemtenumlset.com": {
-   "fails": 21,
+   "fails": 22,
    "down": true,
    "downSince": "2026-12-21T12:06:14.284Z",
    "lastAlertAt": "2026-12-21T12:06:14.284Z",
@@ -92,15 +92,15 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-26T10:11:23.335Z",
+ "updatedAt": "2026-12-26T16:26:17.931Z",
  "connectivity": {
   "blind": false,
   "since": null,
   "consecutive": 0,
-  "samples": 2,
+  "samples": 3,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-26T10:11:23.334Z",
+  "lastRunAt": "2026-12-26T16:26:17.566Z",
   "lastAlertAt": null
  }
 }
