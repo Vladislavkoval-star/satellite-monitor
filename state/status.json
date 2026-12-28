@@ -1,7 +1,7 @@
 {
  "hosts": {
   "laperle.platinumlist.net": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -19,35 +19,16 @@
    "lastFailureKind": null
   },
   "ilt20.platinumlist.net": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
    "lastReason": "HTTP 403 (2 попытки)",
    "lastFailureKind": "http"
-  },
-  "pltinuumlist-jo.com": {
-   "fails": 98,
-   "down": true,
-   "downSince": "2026-11-26T10:55:43.937Z",
-   "lastAlertAt": "2026-11-26T10:55:43.937Z",
-   "lastSslAlertAt": null,
-   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
-   "lastFailureKind": "dns",
-   "dedupedWithRender": true
   },
   "arabian-days.platinumlist.net": {
-   "fails": 9,
-   "down": true,
-   "downSince": "2026-12-26T16:26:17.931Z",
-   "lastAlertAt": "2026-12-26T16:26:17.931Z",
-   "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
-  },
-  "uaeproleague.platinumlist.net": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -56,7 +37,7 @@
    "lastFailureKind": "http"
   },
   "paltenuamlaest.com": {
-   "fails": 69,
+   "fails": 70,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -65,7 +46,7 @@
    "lastFailureKind": "dns"
   },
   "plaeuinemt.com": {
-   "fails": 57,
+   "fails": 58,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -74,7 +55,7 @@
    "lastFailureKind": "dns"
   },
   "nye.platinumlist.net": {
-   "fails": 9,
+   "fails": 10,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
@@ -83,16 +64,34 @@
    "lastFailureKind": "http"
   },
   "plaemtenumlset.com": {
-   "fails": 30,
+   "fails": 31,
    "down": true,
    "downSince": "2026-12-21T12:06:14.284Z",
    "lastAlertAt": "2026-12-21T12:06:14.284Z",
    "lastSslAlertAt": null,
    "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
    "lastFailureKind": "dns"
+  },
+  "christmas.platinumlist.net": {
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-28T17:41:40.208Z",
+   "lastAlertAt": "2026-12-28T17:41:40.208Z",
+   "lastSslAlertAt": null,
+   "lastReason": "HTTP 403 (2 попытки)",
+   "lastFailureKind": "http"
+  },
+  "paentatemste.com": {
+   "fails": 1,
+   "down": true,
+   "downSince": "2026-12-28T17:41:40.208Z",
+   "lastAlertAt": "2026-12-28T17:41:40.208Z",
+   "lastSslAlertAt": null,
+   "lastReason": "DNS не резолвится (ENOTFOUND) (2 попытки)",
+   "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-28T07:10:22.846Z",
+ "updatedAt": "2026-12-28T17:41:40.208Z",
  "connectivity": {
   "blind": false,
   "since": null,
@@ -100,7 +99,7 @@
   "samples": 3,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-28T07:10:22.845Z",
+  "lastRunAt": "2026-12-28T17:41:39.534Z",
   "lastAlertAt": null
  }
 }
