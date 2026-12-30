@@ -1,13 +1,13 @@
 {
  "hosts": {
   "laperle.platinumlist.net": {
-   "fails": 16,
+   "fails": 17,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
+   "lastReason": "сетевая ошибка: TypeError (3 попытки)",
+   "lastFailureKind": "transport"
   },
   "platinumlist.londontheatredirect.com": {
    "fails": 0,
@@ -19,25 +19,25 @@
    "lastFailureKind": null
   },
   "ilt20.platinumlist.net": {
-   "fails": 16,
+   "fails": 17,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
+   "lastReason": "сетевая ошибка: TypeError (3 попытки)",
+   "lastFailureKind": "transport"
   },
   "arabian-days.platinumlist.net": {
-   "fails": 16,
+   "fails": 17,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
+   "lastReason": "сетевая ошибка: TypeError (3 попытки)",
+   "lastFailureKind": "transport"
   },
   "paltenuamlaest.com": {
-   "fails": 76,
+   "fails": 77,
    "down": true,
    "downSince": "2026-12-08T01:52:42.024Z",
    "lastAlertAt": "2026-12-08T01:52:42.024Z",
@@ -46,7 +46,7 @@
    "lastFailureKind": "dns"
   },
   "plaeuinemt.com": {
-   "fails": 64,
+   "fails": 65,
    "down": true,
    "downSince": "2026-12-15T02:47:52.640Z",
    "lastAlertAt": "2026-12-15T02:47:52.640Z",
@@ -55,16 +55,16 @@
    "lastFailureKind": "dns"
   },
   "nye.platinumlist.net": {
-   "fails": 16,
+   "fails": 17,
    "down": true,
    "downSince": "2026-12-26T16:26:17.931Z",
    "lastAlertAt": "2026-12-26T16:26:17.931Z",
    "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
+   "lastReason": "сетевая ошибка: TypeError (3 попытки)",
+   "lastFailureKind": "transport"
   },
   "plaemtenumlset.com": {
-   "fails": 37,
+   "fails": 38,
    "down": true,
    "downSince": "2026-12-21T12:06:14.284Z",
    "lastAlertAt": "2026-12-21T12:06:14.284Z",
@@ -73,16 +73,16 @@
    "lastFailureKind": "dns"
   },
   "christmas.platinumlist.net": {
-   "fails": 7,
+   "fails": 8,
    "down": true,
    "downSince": "2026-12-28T17:41:40.208Z",
    "lastAlertAt": "2026-12-28T17:41:40.208Z",
    "lastSslAlertAt": null,
-   "lastReason": "HTTP 403 (2 попытки)",
-   "lastFailureKind": "http"
+   "lastReason": "сетевая ошибка: TypeError (3 попытки)",
+   "lastFailureKind": "transport"
   },
   "paentatemste.com": {
-   "fails": 7,
+   "fails": 8,
    "down": true,
    "downSince": "2026-12-28T17:41:40.208Z",
    "lastAlertAt": "2026-12-28T17:41:40.208Z",
@@ -91,15 +91,15 @@
    "lastFailureKind": "dns"
   }
  },
- "updatedAt": "2026-12-30T10:02:56.851Z",
+ "updatedAt": "2026-12-30T17:37:13.355Z",
  "connectivity": {
   "blind": false,
   "since": null,
   "consecutive": 0,
-  "samples": 3,
+  "samples": 4,
   "blindSamples": 0,
   "codes": [],
-  "lastRunAt": "2026-12-30T10:02:56.850Z",
+  "lastRunAt": "2026-12-30T17:37:13.354Z",
   "lastAlertAt": null
  }
 }
